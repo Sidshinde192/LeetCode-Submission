@@ -1,7 +1,6 @@
 class Solution {
     public int minEatingSpeed(int[] piles, int h) {
         int low = 1;
-
         int max = Integer.MIN_VALUE;
 
         for(int num : piles){
@@ -28,7 +27,7 @@ class Solution {
         int total =0;
 
         for(int i =0; i< piles.length;i++){
-            total += Math.ceil((double)piles[i] / (double) mid);
+            total += Math.ceil((double) piles[i] / (double) mid);
         }
 
         return total <= h;
