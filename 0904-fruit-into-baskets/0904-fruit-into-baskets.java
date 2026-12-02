@@ -4,7 +4,6 @@ class Solution {
 
         int left =0;
         int right =0;
-
         int maxLength =0;
 
         Map<Integer, Integer> map = new HashMap<>();
@@ -16,7 +15,6 @@ class Solution {
 
             if(map.size() > 2){
                 int leftNum = fruits[left];
-
                 map.put(leftNum, map.get(leftNum) - 1);
 
                 if(map.get(leftNum) == 0){
