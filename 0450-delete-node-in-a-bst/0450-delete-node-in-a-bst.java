@@ -35,6 +35,7 @@ class Solution {
                     root = root.left;
                 }
             }
+        
             else{
                 if(root.right != null && root.right.val == key){
                     root.right = helper(root.right);
@@ -47,6 +48,8 @@ class Solution {
         }
 
         return dummy;
+
+
     }
 
     public TreeNode helper(TreeNode root){
