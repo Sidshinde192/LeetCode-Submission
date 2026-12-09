@@ -263,6 +263,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0424-longest-repeating-character-replacement](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/0424-longest-repeating-character-replacement) |
 | [0443-string-compression](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/0443-string-compression) |
 | [0472-concatenated-words](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/0472-concatenated-words) |
+| [0536-construct-binary-tree-from-string](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/0536-construct-binary-tree-from-string) |
 | [0567-permutation-in-string](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/0567-permutation-in-string) |
 | [0647-palindromic-substrings](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/0647-palindromic-substrings) |
 | [0678-valid-parenthesis-string](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/0678-valid-parenthesis-string) |
@@ -421,6 +422,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0456-132-pattern](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/0456-132-pattern) |
 | [0496-next-greater-element-i](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/0503-next-greater-element-ii) |
+| [0536-construct-binary-tree-from-string](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/0536-construct-binary-tree-from-string) |
 | [0678-valid-parenthesis-string](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/0678-valid-parenthesis-string) |
 | [0735-asteroid-collision](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/0739-daily-temperatures) |
@@ -707,6 +709,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0226-invert-binary-tree](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/0226-invert-binary-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0450-delete-node-in-a-bst](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/0450-delete-node-in-a-bst) |
+| [0536-construct-binary-tree-from-string](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/0536-construct-binary-tree-from-string) |
 | [0543-diameter-of-binary-tree](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/0543-diameter-of-binary-tree) |
 | [0666-path-sum-iv](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/0666-path-sum-iv) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
@@ -737,6 +740,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0269-alien-dictionary](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/0269-alien-dictionary) |
 | [0472-concatenated-words](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/0472-concatenated-words) |
+| [0536-construct-binary-tree-from-string](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/0536-construct-binary-tree-from-string) |
 | [0543-diameter-of-binary-tree](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/0543-diameter-of-binary-tree) |
 | [0547-number-of-provinces](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/0547-number-of-provinces) |
 | [0666-path-sum-iv](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/0666-path-sum-iv) |
@@ -775,6 +779,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0226-invert-binary-tree](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/0226-invert-binary-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0450-delete-node-in-a-bst](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/0450-delete-node-in-a-bst) |
+| [0536-construct-binary-tree-from-string](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/0536-construct-binary-tree-from-string) |
 | [0543-diameter-of-binary-tree](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/0543-diameter-of-binary-tree) |
 | [0666-path-sum-iv](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/0666-path-sum-iv) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
