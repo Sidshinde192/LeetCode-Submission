@@ -3,18 +3,18 @@ class Solution {
         int n = grid.length;
         int m = grid[0].length;
 
-        int count =0;
         int [][] visited = new int[n][m];
-        int[] dr= {-1,0,1,0};
-        int [] dc= {0,1,0,-1};
-         int maxArea = 0;
+        int [] dr = {-1, 0, 1, 0};
+        int [] dc = {0, 1, 0, -1};
+
+        int maxArea =0;
+
         for(int i =0; i< n;i++){
             for(int j =0; j< m;j++){
                 if(grid[i][j] == 1 && visited[i][j] == 0){
-                   int currentArea =
-                        dfs(i, j, n, m, grid, visited, dr, dc);
+                    int currArea = dfs(i, j, grid, visited, dr, dc, n, m);
 
-                    maxArea = Math.max(maxArea, currentArea);
+                    maxArea = Math.max(currArea, maxArea);
                 }
             }
         }
@@ -22,7 +22,7 @@ class Solution {
         return maxArea;
     }
 
-    public int  dfs(int row, int col, int n, int m, int[][] grid, int[][] visited, int[] dr, int[] dc){
+    public int dfs(int row, int col, int [][] grid, int [][] visited, int [] dr, int [] dc, int n, int m){
         visited[row][col] = 1;
         int area = 1;
 
@@ -30,11 +30,11 @@ class Solution {
             int nrow = dr[i] + row;
             int ncol = dc[i] + col;
 
-            if(nrow >=0 && nrow < n && ncol >= 0 && ncol < m && visited[nrow][ncol] == 0 && grid[nrow][ncol] == 1){
-                area += dfs(nrow, ncol, n, m, grid, visited, dr, dc);
+            if(nrow >=0 && nrow < n && ncol >= 0 && ncol < m && grid[nrow][ncol] == 1 && visited[nrow][ncol] == 0){
+                area += dfs(nrow, ncol, grid, visited, dr, dc, n , m);
             }
         }
 
-         return area;
+        return area;
     }
 }
