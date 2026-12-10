@@ -4,11 +4,10 @@ class Solution {
 
         int [] hash = new int[26];
 
-
-        for(int i =0; i< n;i++){
-            char ch = s.charAt(i);
+        for(char ch : s.toCharArray()){
             hash[ch - 'a']++;
         }
+
 
         int max =0;
         int letter =0;
@@ -25,7 +24,7 @@ class Solution {
         }
 
         char [] res = new char[n];
-        int idx = 0;
+        int idx =0;
 
         while(hash[letter]-- > 0){
             res[idx] = (char)(letter + 'a');
@@ -34,11 +33,11 @@ class Solution {
 
         for(int i =0; i< hash.length;i++){
             while(hash[i]-- > 0){
-                if(idx >= res.length){
+                if(idx >= n){
                     idx = 1;
                 }
 
-                res[idx] =(char)(i + 'a');
+                res[idx] = (char)(i+'a');
                 idx+=2;
             }
         }
