@@ -1,11 +1,13 @@
 class Solution {
     public int trap(int[] height) {
         int n = height.length;
-        int total =0;
-        int leftMax=0;
+
+        int leftMax = 0;
         int rightMax =0;
         int left =0;
         int right = n-1;
+
+        int total =0;
 
         while(left < right){
             if(height[left] <= height[right]){
@@ -29,6 +31,5 @@ class Solution {
         }
 
         return total;
-        
     }
 }
