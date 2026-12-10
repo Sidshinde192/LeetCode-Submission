@@ -3,11 +3,13 @@ class Solution {
         int n = s.length();
 
         int left =0;
-        int right =0;
-        Map<Character, Integer> map = new HashMap<>();
-        int maxLength = 0;
 
-        while(right < n){
+        Map<Character, Integer> map = new HashMap<>();
+
+        int maxLength =0;
+
+
+        for(int right =0; right < n;right++){
             char ch = s.charAt(right);
 
             if(map.containsKey(ch)){
@@ -15,10 +17,14 @@ class Solution {
             }
 
             map.put(ch, right);
+
             maxLength = Math.max(maxLength, right - left + 1);
-            right++;
+
+
         }
 
         return maxLength;
+
+        
     }
 }
