@@ -4,12 +4,13 @@ class Solution {
 
         int left =0;
         int right = n-1;
-        int maxLength =0;
+
+        int maxArea =0;
 
         while(left < right){
             int area = Math.min(height[left], height[right]) * (right - left);
 
-            maxLength = Math.max(area, maxLength);
+            maxArea = Math.max(maxArea, area);
 
             if(height[left] < height[right]){
                 left++;
@@ -19,6 +20,6 @@ class Solution {
             }
         }
 
-        return maxLength;
+        return maxArea;
     }
 }
