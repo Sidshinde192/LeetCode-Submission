@@ -27,7 +27,7 @@ class LRUCache {
             Node node = map.get(key);
             remove(node);
             insert(node);
-            return node.key;
+            return node.val;
         }
         else{
             return -1;
