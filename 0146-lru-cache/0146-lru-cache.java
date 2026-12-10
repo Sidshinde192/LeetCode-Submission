@@ -5,22 +5,21 @@ class LRUCache {
         Node next;
         Node prev;
 
-        Node(int key, int val){
+        public Node(int key, int val){
             this.key = key;
             this.val = val;
         }
     }
 
+    Map<Integer, Node> map  = new HashMap<>();;
+    int capacity;
     Node head = new Node(0,0);
     Node tail = new Node(0,0);
-    Map<Integer, Node> map = new HashMap<>();
-    int capacity;
 
     public LRUCache(int capacity) {
         this.capacity = capacity;
         head.next = tail;
         tail.prev = head;
-        
     }
     
     public int get(int key) {
@@ -28,7 +27,7 @@ class LRUCache {
             Node node = map.get(key);
             remove(node);
             insert(node);
-            return node.val;
+            return node.key;
         }
         else{
             return -1;
@@ -39,10 +38,13 @@ class LRUCache {
         if(map.containsKey(key)){
             remove(map.get(key));
         }
+
         if(map.size() == capacity){
             remove(tail.prev);
         }
+
         insert(new Node(key, value));
+        
     }
 
     public void remove(Node node){
