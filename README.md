@@ -301,6 +301,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/3863-minimum-operations-to-sort-a-string) |
+| [3983-subsequence-after-one-replacement](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/3983-subsequence-after-one-replacement) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -408,6 +409,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1768-merge-strings-alternately](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/1768-merge-strings-alternately) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2938-separate-black-and-white-balls](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/2938-separate-black-and-white-balls) |
+| [3983-subsequence-after-one-replacement](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/3983-subsequence-after-one-replacement) |
 ## Stack
 |  |
 | ------- |
