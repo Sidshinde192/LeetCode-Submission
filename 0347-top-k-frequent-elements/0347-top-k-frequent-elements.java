@@ -21,6 +21,7 @@ class Solution {
         for(Map.Entry<Integer, Integer> entry : map.entrySet()){
             int key = entry.getKey();
             int val = entry.getValue();
+
             pq.add(new Pair(key, val));
         }
 
@@ -32,5 +33,6 @@ class Solution {
         }
 
         return res;
+
     }
 }
