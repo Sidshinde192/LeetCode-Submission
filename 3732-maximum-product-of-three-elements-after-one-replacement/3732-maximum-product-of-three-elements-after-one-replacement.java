@@ -1,16 +1,20 @@
 class Solution {
     public long maxProduct(int[] nums) {
-        long mx = 0;
-        long mx2 = 0;
-        for (int x : nums) {
-            long v = Math.abs((long) x);
-            if (v > mx) {
-                mx2 = mx;
-                mx = v;
-            } else if (v > mx2) {
-                mx2 = v;
+        long max1 = 0;
+        long max2 =0;
+
+        for(int num : nums){
+            long val = Math.abs((long) num);
+
+            if(val > max1){
+                max2 = max1;
+                max1 = val;
+            }
+            else if(val > max2){
+                max2 = val;
             }
         }
-        return mx * mx2 * 100000L;
+
+        return max1 * max2 * 100000L;
     }
 }
