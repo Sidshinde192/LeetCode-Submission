@@ -3,7 +3,6 @@ class Solution {
         int n = s1.length();
         int m = s2.length();
 
-
         if(n > m){
             return false;
         }
@@ -14,16 +13,15 @@ class Solution {
             freq1[ch - 'a']++;
         }
 
-        int [] freq2 = new int[26];
-
         int left =0;
         int right =0;
+        int [] freq2 = new int[26];
 
         while(right < m){
             freq2[s2.charAt(right) - 'a']++;
 
             if(right - left + 1 > n){
-                freq2[s2.charAt(left) - 'a']--;
+                freq2[s2.charAt(left) -'a']--;
                 left++;
             }
 
@@ -40,12 +38,9 @@ class Solution {
                     return true;
                 }
             }
-
             right++;
         }
 
         return false;
     }
-
-    
 }
