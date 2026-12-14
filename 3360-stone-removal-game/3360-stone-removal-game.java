@@ -1,7 +1,7 @@
 class Solution {
     public boolean canAliceWin(int n) {
         int take = 10;
-        int k = 0;
+        int k =0;
 
         while(n >= take){
             n -= take;
@@ -9,6 +9,6 @@ class Solution {
             k++;
         }
 
-        return k % 2 == 1;
+        return k % 2==1;
     }
 }
