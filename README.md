@@ -728,6 +728,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0536-construct-binary-tree-from-string](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/0536-construct-binary-tree-from-string) |
 | [0543-diameter-of-binary-tree](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/0543-diameter-of-binary-tree) |
 | [0666-path-sum-iv](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/0666-path-sum-iv) |
+| [0742-closest-leaf-in-a-binary-tree](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/0742-closest-leaf-in-a-binary-tree) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [1038-binary-search-tree-to-greater-sum-tree](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/1038-binary-search-tree-to-greater-sum-tree) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
@@ -762,6 +763,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0666-path-sum-iv](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/0666-path-sum-iv) |
 | [0695-max-area-of-island](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/0733-flood-fill) |
+| [0742-closest-leaf-in-a-binary-tree](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/0742-closest-leaf-in-a-binary-tree) |
 | [0743-network-delay-time](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/0785-is-graph-bipartite) |
 | [0802-find-eventual-safe-states](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/0802-find-eventual-safe-states) |
@@ -798,6 +800,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0536-construct-binary-tree-from-string](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/0536-construct-binary-tree-from-string) |
 | [0543-diameter-of-binary-tree](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/0543-diameter-of-binary-tree) |
 | [0666-path-sum-iv](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/0666-path-sum-iv) |
+| [0742-closest-leaf-in-a-binary-tree](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/0742-closest-leaf-in-a-binary-tree) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [1038-binary-search-tree-to-greater-sum-tree](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/1038-binary-search-tree-to-greater-sum-tree) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
@@ -837,6 +840,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0547-number-of-provinces](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/0547-number-of-provinces) |
 | [0695-max-area-of-island](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/0733-flood-fill) |
+| [0742-closest-leaf-in-a-binary-tree](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/0742-closest-leaf-in-a-binary-tree) |
 | [0743-network-delay-time](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/0785-is-graph-bipartite) |
 | [0802-find-eventual-safe-states](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/0802-find-eventual-safe-states) |
