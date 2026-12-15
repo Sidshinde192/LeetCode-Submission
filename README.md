@@ -141,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1882-process-tasks-using-servers](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/1882-process-tasks-using-servers) |
 | [1901-find-a-peak-element-ii](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/1901-find-a-peak-element-ii) |
 | [1929-concatenation-of-array](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/1929-concatenation-of-array) |
+| [1992-find-all-groups-of-farmland](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/1992-find-all-groups-of-farmland) |
 | [2187-minimum-time-to-complete-trips](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/2187-minimum-time-to-complete-trips) |
 | [2256-minimum-average-difference](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/2256-minimum-average-difference) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/2333-minimum-sum-of-squared-difference) |
@@ -779,6 +780,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1660-correct-a-binary-tree](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/1660-correct-a-binary-tree) |
 | [1740-find-distance-in-a-binary-tree](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/1740-find-distance-in-a-binary-tree) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/1971-find-if-path-exists-in-graph) |
+| [1992-find-all-groups-of-farmland](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/1992-find-all-groups-of-farmland) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/3841-palindromic-path-queries-in-a-tree) |
@@ -858,6 +860,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1730-shortest-path-to-get-food](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/1730-shortest-path-to-get-food) |
 | [1740-find-distance-in-a-binary-tree](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/1740-find-distance-in-a-binary-tree) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/1971-find-if-path-exists-in-graph) |
+| [1992-find-all-groups-of-farmland](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/1992-find-all-groups-of-farmland) |
 ## Matrix
 |  |
 | ------- |
@@ -884,6 +887,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1672-richest-customer-wealth](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/1672-richest-customer-wealth) |
 | [1730-shortest-path-to-get-food](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/1730-shortest-path-to-get-food) |
 | [1901-find-a-peak-element-ii](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/1901-find-a-peak-element-ii) |
+| [1992-find-all-groups-of-farmland](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/1992-find-all-groups-of-farmland) |
 | [3665-twisted-mirror-path-count](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/3665-twisted-mirror-path-count) |
 ## Sliding Window
 |  |
