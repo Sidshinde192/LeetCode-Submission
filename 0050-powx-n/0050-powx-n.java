@@ -5,17 +5,17 @@ class Solution {
         long power = n;
 
         if(power < 0){
-            power = -power;
+            power =  -power;
         }
 
         while(power != 0){
-            if(power % 2 == 1){
-                ans = ans *x;
-                power = power -1;
+            if(power% 2 == 1){
+                ans = ans * x;
+                power = power - 1;
             }
             else{
-                 x= x* x;
-                 power = power / 2;
+                x = x * x;
+                power = power/2;
             }
         }
 
