@@ -200,6 +200,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0224-basic-calculator](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/0224-basic-calculator) |
 | [0227-basic-calculator-ii](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/0227-basic-calculator-ii) |
 | [0231-power-of-two](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/0231-power-of-two) |
+| [0258-add-digits](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/0258-add-digits) |
 | [0263-ugly-number](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/0263-ugly-number) |
 | [0268-missing-number](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/0268-missing-number) |
 | [0380-insert-delete-getrandom-o1](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/0380-insert-delete-getrandom-o1) |
@@ -943,6 +944,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/0054-spiral-matrix) |
 | [0067-add-binary](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/0067-add-binary) |
 | [0068-text-justification](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/0068-text-justification) |
+| [0258-add-digits](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/0258-add-digits) |
 | [0353-design-snake-game](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/0353-design-snake-game) |
 | [0412-fizz-buzz](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/0412-fizz-buzz) |
 | [0735-asteroid-collision](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/0735-asteroid-collision) |
@@ -1245,6 +1247,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/0204-count-primes) |
+| [0258-add-digits](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/0258-add-digits) |
 | [1201-ugly-number-iii](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/1201-ugly-number-iii) |
 | [2413-smallest-even-multiple](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/2413-smallest-even-multiple) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/3411-maximum-subarray-with-equal-products) |
