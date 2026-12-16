@@ -6,9 +6,9 @@ class Solution {
             map.put(ch, map.getOrDefault(ch, 0) + 1);
         }
 
-        PriorityQueue<Integer> pq = new PriorityQueue<>((a,b) -> b - a);
-
+        PriorityQueue<Integer> pq = new PriorityQueue<>(Collections.reverseOrder());
         pq.addAll(map.values());
+
 
         int time =0;
 
@@ -18,9 +18,7 @@ class Solution {
             for(int i =0; i<=n;i++){
                 if(!pq.isEmpty()){
                     temp.add(pq.poll());
-
                 }
-                
             }
 
             for(int freq : temp){
@@ -31,9 +29,9 @@ class Solution {
 
             time += pq.isEmpty() ? temp.size() : n + 1;
 
+
         }
 
         return time;
-        
     }
 }
