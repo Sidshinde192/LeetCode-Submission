@@ -3,7 +3,7 @@ class Solution {
         int n = nums.length;
 
         if(n == 0 && k ==0){
-            return new int[]{0};
+            return new int[0];
         }
 
         int [] ans = new int [n-k+1];
@@ -21,7 +21,7 @@ class Solution {
 
             dq.offer(i);
 
-            if(i >= k - i){
+            if(i >= k - 1){
                 ans[i - k + 1] = nums[dq.peekFirst()];
             }
 
