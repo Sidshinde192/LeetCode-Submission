@@ -2,12 +2,14 @@ class Solution {
     class Pair{
         int num;
         int freq;
+
         Pair(int num, int freq){
             this.num = num;
             this.freq = freq;
         }
     }
     public int[] topKFrequent(int[] nums, int k) {
+
         int n = nums.length;
 
         Map<Integer, Integer> map = new HashMap<>();
@@ -27,12 +29,12 @@ class Solution {
 
         int [] res = new int[k];
 
-        for(int i =0; i< k;i++){
-            int val = pq.poll().num;
-            res[i] = val;
+        for(int i =0; i<k;i++){
+            int num = pq.poll().num;
+            res[i] = num;
         }
 
         return res;
-
+        
     }
 }
