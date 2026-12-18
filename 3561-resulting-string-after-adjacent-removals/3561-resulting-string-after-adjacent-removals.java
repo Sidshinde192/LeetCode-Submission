@@ -1,16 +1,19 @@
 class Solution {
     public String resultingString(String s) {
-        StringBuilder st = new StringBuilder();
-        for (char c : s.toCharArray()) {
-            if (st.length() > 0) {
-                int d = Math.abs(st.charAt(st.length() - 1) - c);
-                if (d == 1 || d == 25) {
-                    st.deleteCharAt(st.length() - 1);
+        StringBuilder ans = new StringBuilder();
+
+        for(char ch : s.toCharArray()){
+            if(ans.length() > 0){
+                int distance = Math.abs(ans.charAt(ans.length() - 1) - ch);
+
+                if(distance == 1 || distance == 25){
+                    ans.deleteCharAt(ans.length() - 1);
                     continue;
                 }
             }
-            st.append(c);
+            ans.append(ch);
         }
-        return st.toString();
+
+        return ans.toString();
     }
 }
