@@ -15,6 +15,7 @@ class Solution {
 
         int carry =0;
 
+
         while(l1 != null || l2 != null){
             int sum = carry;
 
@@ -29,9 +30,12 @@ class Solution {
             }
 
             carry = sum /10;
-            sum = sum % 10;
+            sum = sum %10;
+
             result.next = new ListNode(sum);
             result = result.next;
+
+
         }
 
         if(carry == 1){
@@ -40,6 +44,5 @@ class Solution {
         }
 
         return dummy.next;
-        
     }
 }
