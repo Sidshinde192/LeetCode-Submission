@@ -1,7 +1,6 @@
 class Solution {
     public int longestConsecutive(int[] nums) {
         int n = nums.length;
-        
 
         if(n == 0){
             return 0;
@@ -10,6 +9,7 @@ class Solution {
         if(n == 1){
             return 1;
         }
+
 
         Set<Integer> set = new HashSet<>();
 
@@ -20,9 +20,9 @@ class Solution {
         int ans = 1;
 
         for(int it : set){
-            if(!set.contains(it-1)){
+            if(!set.contains(it - 1)){
                 int num = it;
-                int count =1;
+                int count = 1;
 
                 while(set.contains(num + 1)){
                     num = num + 1;
