@@ -4,15 +4,15 @@ class Solution {
             return false;
         }
 
-        int rev = 0;
+        int rev =0;
         int n = x;
 
-        while(x != 0){
-            int d = x % 10;
-            rev = rev * 10 + d;
-            x = x /10;
+        while(n != 0){
+            int mod = n %10;
+            rev = rev * 10 + mod;
+            n = n/10;
         }
 
-        return rev == n;
+        return rev == x;
     }
 }
