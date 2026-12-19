@@ -18,33 +18,35 @@ class Solution {
             return list1;
         }
 
-        ListNode result = new ListNode(0);
-        ListNode dummy = result;
+        ListNode dummy = new ListNode(0);
+        ListNode result = dummy;
+
 
         while(list1 != null && list2 != null){
-            if(list1.val < list2.val){
-                dummy.next = list1;
-                list1 = list1.next;
+            if(list1.val <= list2.val){
+               result.next = list1;
+               list1 = list1.next;
             }
             else{
-                dummy.next = list2;
+                result.next = list2;
                 list2 = list2.next;
             }
-            dummy = dummy.next;
+
+            result = result.next;
         }
 
         if(list1 != null){
-            dummy.next = list1;
-            dummy = dummy.next;
+            result.next = list1;
+            result = result.next;
+            
+
         }
 
         if(list2 != null){
-            dummy.next = list2;
-            dummy = dummy.next;
+            result.next = list2;
+            result = result.next;
         }
 
-        return result.next;
-
-
+        return dummy.next;
     }
 }
