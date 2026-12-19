@@ -1,26 +1,28 @@
 class Solution {
     public List<List<Integer>> subsets(int[] nums) {
-        List<List<Integer>> ans = new ArrayList<>();
-
         int n = nums.length;
 
-        if(n == 0){
+        List<List<Integer>> ans = new ArrayList<>();
+
+        if(n==0){
             return ans;
         }
 
-        dfs(0, ans, new ArrayList<>(), nums);
+
+        solve(0, ans, nums, new ArrayList<>());
 
         return ans;
 
 
+        
     }
 
-    public void dfs(int start, List<List<Integer>> ans, List<Integer> temp, int [] nums){
+    public void solve(int start, List<List<Integer>> ans, int [] nums, List<Integer> temp){
         ans.add(new ArrayList<>(temp));
 
-        for(int i = start; i< nums.length;i++){
+        for(int i = start;i< nums.length;i++){
             temp.add(nums[i]);
-            dfs(i+1, ans, temp, nums);
+            solve(i+1, ans, nums, temp);
             temp.remove(temp.size() - 1);
         }
     }
