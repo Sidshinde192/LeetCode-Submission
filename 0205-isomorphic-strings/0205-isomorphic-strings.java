@@ -10,7 +10,6 @@ class Solution {
             char og = s.charAt(i);
             char re = t.charAt(i);
 
-
             if(!map.containsKey(og)){
                 if(!map.containsValue(re)){
                     map.put(og, re);
@@ -28,6 +27,5 @@ class Solution {
         }
 
         return true;
-        
     }
 }
