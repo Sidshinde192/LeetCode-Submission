@@ -21,17 +21,18 @@ class Solution {
             return ans;
         }
 
-        dfs(root, ans);
+        preorder(root, ans);
+
         return ans;
     }
 
-    public void dfs(TreeNode root, List<Integer> ans){
+    public void preorder(TreeNode root, List<Integer> ans){
         if(root == null){
             return;
         }
 
         ans.add(root.val);
-        dfs(root.left, ans);
-        dfs(root.right, ans);
+        preorder(root.left, ans);
+        preorder(root.right, ans);
     }
 }
