@@ -7,8 +7,9 @@ class Solution {
                 return false;
             }
 
-            maxJump = Math.max(maxJump, nums[i] + i);
+            maxJump = Math.max(maxJump, i + nums[i]);
         }
+
         return true;
     }
 }
