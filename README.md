@@ -727,6 +727,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/0231-power-of-two) |
 | [0234-palindrome-linked-list](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/0234-palindrome-linked-list) |
 | [0394-decode-string](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/0394-decode-string) |
+| [0776-split-bst](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/0776-split-bst) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/3483-unique-3-digit-even-numbers) |
 ## Floyd's Cycle Finding Algorithm
 |  |
@@ -752,6 +753,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0543-diameter-of-binary-tree](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/0543-diameter-of-binary-tree) |
 | [0666-path-sum-iv](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/0666-path-sum-iv) |
 | [0742-closest-leaf-in-a-binary-tree](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/0742-closest-leaf-in-a-binary-tree) |
+| [0776-split-bst](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/0776-split-bst) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0968-binary-tree-cameras](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/0968-binary-tree-cameras) |
 | [1038-binary-search-tree-to-greater-sum-tree](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/1038-binary-search-tree-to-greater-sum-tree) |
@@ -828,6 +830,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0543-diameter-of-binary-tree](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/0543-diameter-of-binary-tree) |
 | [0666-path-sum-iv](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/0666-path-sum-iv) |
 | [0742-closest-leaf-in-a-binary-tree](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/0742-closest-leaf-in-a-binary-tree) |
+| [0776-split-bst](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/0776-split-bst) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0968-binary-tree-cameras](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/0968-binary-tree-cameras) |
 | [1038-binary-search-tree-to-greater-sum-tree](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/1038-binary-search-tree-to-greater-sum-tree) |
@@ -1200,6 +1203,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0098-validate-binary-search-tree](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/0098-validate-binary-search-tree) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0450-delete-node-in-a-bst](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/0450-delete-node-in-a-bst) |
+| [0776-split-bst](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/0776-split-bst) |
 | [1038-binary-search-tree-to-greater-sum-tree](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/1038-binary-search-tree-to-greater-sum-tree) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 ## Manacher
