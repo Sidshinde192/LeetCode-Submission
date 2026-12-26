@@ -1,47 +1,60 @@
 class Solution {
-    public int minSwaps(int[] nums) {
-         int n = nums.length;
-        int[] digitSum = new int[n];
-        for (int i = 0; i < n; i++) {
-            int x = nums[i],
-                sum = 0;
-            while (x > 0) {
-                sum += x % 10;
-                x /= 10;
-            }
-            digitSum[i] = sum;
+    public int getDigitSum(int n){
+        int sum =0;
+
+        while(n > 0){
+            sum += n % 10;
+            n = n / 10;
         }
 
-        Integer[] indices = new Integer[n];
-        for (int i = 0; i < n; i++) {
-            indices[i] = i;
+        return sum;
+    }
+    public int minSwaps(int[] nums) {
+        int n = nums.length;
+
+        Integer[] afterSorted = new Integer[n];
+
+        for(int i =0; i< n;i++){
+            afterSorted[i] = nums[i];
         }
-        Arrays.sort(indices, (a, b) -> {
-            if (digitSum[a] != digitSum[b]) {
-                return Integer.compare(digitSum[a], digitSum[b]);
-            }
-            return Integer.compare(nums[a], nums[b]);
+
+        Arrays.sort(afterSorted, (a, b) -> {
+           int sum1 = getDigitSum(a);
+           int sum2 = getDigitSum(b);
+
+           if(sum1 != sum2){
+             return Integer.compare(sum1, sum2);
+           }
+
+           return Integer.compare(a, b);
         });
 
-        int[] targetPos = new int[n];
-        for (int pos = 0; pos < n; pos++) {
-            targetPos[indices[pos]] = pos;
+        Map<Integer, Integer> map = new HashMap<>();
+
+        for(int i =0; i< n;i++){
+            map.put(nums[i], i);
         }
 
-        boolean[] visited = new boolean[n];
-        int cycles = 0;
-        for (int i = 0; i < n; i++) {
-            if (!visited[i]) {
-                cycles++;
-                int j = i;
-                while (!visited[j]) {
-                    visited[j] = true;
-                    j = targetPos[j];
-                }
+        int swap =0;
+
+        for(int i =0; i< n;i++){
+            int expectedValue = afterSorted[i];
+            int currVal = nums[i];
+
+            if(expectedValue == currVal){
+                continue;
             }
+
+            int idx = map.get(expectedValue);
+
+            nums[i] = expectedValue;
+            nums[idx] = currVal;
+
+            map.put(expectedValue, i);
+            map.put(currVal, idx);
+            swap++;
         }
 
-        return n - cycles;
-
+        return swap;
     }
 }
