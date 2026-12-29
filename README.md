@@ -150,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2256-minimum-average-difference](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/2256-minimum-average-difference) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2361-minimum-costs-using-the-train-line](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/2361-minimum-costs-using-the-train-line) |
+| [2473-minimum-cost-to-buy-apples](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/2473-minimum-cost-to-buy-apples) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2747-count-zero-request-servers](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/2747-count-zero-request-servers) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -1032,6 +1033,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1882-process-tasks-using-servers](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/1882-process-tasks-using-servers) |
 | [2093-minimum-cost-to-reach-city-with-discounts](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/2093-minimum-cost-to-reach-city-with-discounts) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/2333-minimum-sum-of-squared-difference) |
+| [2473-minimum-cost-to-buy-apples](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/2473-minimum-cost-to-buy-apples) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Bucket Sort
@@ -1099,12 +1101,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/1971-find-if-path-exists-in-graph) |
 | [2093-minimum-cost-to-reach-city-with-discounts](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/2093-minimum-cost-to-reach-city-with-discounts) |
+| [2473-minimum-cost-to-buy-apples](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/2473-minimum-cost-to-buy-apples) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Shortest Path
 |  |
 | ------- |
 | [0743-network-delay-time](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/0743-network-delay-time) |
 | [2093-minimum-cost-to-reach-city-with-discounts](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/2093-minimum-cost-to-reach-city-with-discounts) |
+| [2473-minimum-cost-to-buy-apples](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/2473-minimum-cost-to-buy-apples) |
 ## Dijkstra's Algorithm
 |  |
 | ------- |
