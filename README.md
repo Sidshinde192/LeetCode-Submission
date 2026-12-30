@@ -294,6 +294,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0767-reorganize-string](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/0767-reorganize-string) |
 | [0771-jewels-and-stones](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/0771-jewels-and-stones) |
 | [0796-rotate-string](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/0796-rotate-string) |
+| [0824-goat-latin](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/0824-goat-latin) |
 | [0856-score-of-parentheses](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [0981-time-based-key-value-store](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/0981-time-based-key-value-store) |
