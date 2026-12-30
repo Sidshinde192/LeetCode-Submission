@@ -15,12 +15,20 @@ class Solution {
             else{
                 newWord = word.substring(1) + start + "ma" + a;
             }
-            ans.append(" " + newWord);
+
+            if(ans.length() > 0){
+                ans.append(" " + newWord);
+
+            }
+            else{
+                ans.append(newWord);
+            }
+            
 
             a = a + "a";
         }
 
-        return ans.toString().substring(1);
+        return ans.toString();
     }
 
     public boolean isVowel(char ch){
