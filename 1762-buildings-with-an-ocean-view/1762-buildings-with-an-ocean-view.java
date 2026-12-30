@@ -2,24 +2,19 @@ class Solution {
     public int[] findBuildings(int[] heights) {
         Stack<Integer> st = new Stack<>();
 
-
-        st.push(0);
-
-        for(int i = 1; i< heights.length;i++){
-
-            while(!st.isEmpty() && heights[i] >= heights[st.peek()]){
-                st.pop();
+        for(int i = heights.length-1;i>=0;i--){
+            if(!st.isEmpty() && heights[i] <= heights[st.peek()]){
+                continue;
             }
 
             st.push(i);
         }
 
-        int n = st.size();
+        int [] res = new int[st.size()];
+        int i =0;
 
-        int [] res = new int[n];
-
-        for(int i = n-1; i>=0 ;i--){
-            res[i] = st.pop();
+        while(!st.isEmpty()){
+            res[i++] = st.pop();
         }
 
         return res;
