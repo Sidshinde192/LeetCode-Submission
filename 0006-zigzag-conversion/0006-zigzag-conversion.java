@@ -3,11 +3,11 @@ class Solution {
         if(numRows == 1){
             return s;
         }
+
         StringBuilder ans = new StringBuilder();
 
         for(int i =0; i< numRows;i++){
             int idx = i;
-
             int deltaSouth = 2 * (numRows - 1 - i);
             int deltaNorth = 2 * i;
             boolean goingDown = true;
@@ -17,6 +17,7 @@ class Solution {
 
                 if(i == 0){
                     idx += deltaSouth;
+
                 }
                 else if(i == numRows - 1){
                     idx += deltaNorth;
@@ -28,15 +29,12 @@ class Solution {
                     else{
                         idx += deltaNorth;
                     }
-
-                    goingDown = !goingDown;
                 }
 
-
+                goingDown = !goingDown;
             }
-
-            
         }
+
         return ans.toString();
     }
 }
