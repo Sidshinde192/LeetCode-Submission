@@ -11,12 +11,10 @@ class Solution {
                 else{
                     cal++;
                 }
-
-               
             }
+
             if(cal == arr2.length){
-                    count++;
-                
+                count++;
             }
         }
 
