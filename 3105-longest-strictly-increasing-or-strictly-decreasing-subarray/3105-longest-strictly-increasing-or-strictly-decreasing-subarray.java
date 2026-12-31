@@ -1,27 +1,26 @@
 class Solution {
     public int longestMonotonicSubarray(int[] nums) {
-          int incLength = 1, decLength = 1;
+        int incLength =1;
+        int decLength = 1;
         int maxLength = 1;
 
-        // Iterate through array comparing adjacent elements
-        for (int pos = 0; pos < nums.length - 1; pos++) {
-            if (nums[pos + 1] > nums[pos]) {
-                // If next element is larger, extend increasing sequence
+        for(int i =0; i< nums.length-1;i++){
+            if(nums[i] < nums[i+1]){
                 incLength++;
-                decLength = 1; // Reset decreasing sequence
-            } else if (nums[pos + 1] < nums[pos]) {
-                // If next element is smaller, extend decreasing sequence
+                decLength= 1;
+            }
+            else if(nums[i] > nums[i+1]){
                 decLength++;
-                incLength = 1; // Reset increasing sequence
-            } else {
-                // If elements are equal, reset both sequences
+                incLength=1;
+            }
+            else{
                 incLength = 1;
                 decLength = 1;
             }
 
-            // Update max length considering both sequences
             maxLength = Math.max(maxLength, Math.max(incLength, decLength));
         }
+
         return maxLength;
     }
 }
