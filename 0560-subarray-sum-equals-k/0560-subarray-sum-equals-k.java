@@ -3,7 +3,7 @@ class Solution {
         int n = nums.length;
 
         
-        int maxLength =0;
+        int count =0;
         int sum =0;
 
         for(int i =0; i< nums.length;i++){
@@ -11,12 +11,12 @@ class Solution {
             for(int j =i;j< nums.length;j++){
                 sum += nums[j];
                 if(sum == k){
-                    maxLength = Math.max(maxLength, j-i+1);
+                    count++;
                 }
             }
 
         }
 
-        return maxLength;
+        return count;
     }
 }
