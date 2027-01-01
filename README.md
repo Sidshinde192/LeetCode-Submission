@@ -681,6 +681,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
+| [3063-linked-list-frequency](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/3063-linked-list-frequency) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/3483-unique-3-digit-even-numbers) |
@@ -728,6 +729,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0234-palindrome-linked-list](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/0234-palindrome-linked-list) |
 | [0445-add-two-numbers-ii](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/0445-add-two-numbers-ii) |
 | [2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points) |
+| [3063-linked-list-frequency](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/3063-linked-list-frequency) |
 ## Recursion
 |  |
 | ------- |
@@ -1057,6 +1059,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1267-count-servers-that-communicate](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/1267-count-servers-that-communicate) |
 | [1603-design-parking-system](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/1603-design-parking-system) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/2053-kth-distinct-string-in-an-array) |
+| [3063-linked-list-frequency](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/3063-linked-list-frequency) |
 | [4066-maximum-equal-adjacent-pairs-after-at-most-one-replacement](https://github.com/Sidshinde192/LeetCode-Submission/tree/master/4066-maximum-equal-adjacent-pairs-after-at-most-one-replacement) |
 ## Quickselect
 |  |
