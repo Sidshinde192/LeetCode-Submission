@@ -21,8 +21,8 @@ class Solution {
 
         for(int i =0; i< n;i++){
             for(int j =0; j< m;j++){
-                if(grid[i][j] == 2){
-                    visited[i][j] = 2;
+                if(grid[i][j] == 2 && visited[i][j] == 0){
+                    visited[i][j] = 1;
                     q.add(new Pair(i, j, 0));
                 }
                 else if(grid[i][j] == 1){
@@ -31,11 +31,12 @@ class Solution {
             }
         }
 
-        int count =0;
+        int [] dr = {-1, 0, 1, 0};
+        int [] dc = {0, 1, 0, -1};
+
         int time =0;
 
-        int [] dr = {-1, 0,1 ,0};
-        int [] dc = {0, 1, 0, -1};
+        int count =0;
 
         while(!q.isEmpty()){
             Pair curr = q.poll();
@@ -50,17 +51,19 @@ class Solution {
                 int ncol = dc[i] + col;
 
                 if(nrow >= 0 && nrow < n && ncol >= 0 && ncol < m && visited[nrow][ncol] == 0 && grid[nrow][ncol] == 1){
-                    visited[nrow][ncol] = 2;
-                    count++;
+                    visited[nrow][ncol] = 1;
                     q.add(new Pair(nrow, ncol, tm + 1));
+                    count++;
                 }
             }
         }
 
-        if(count != countFresh){
+        if(countFresh != count){
             return -1;
         }
 
         return time;
+
+        
     }
 }
